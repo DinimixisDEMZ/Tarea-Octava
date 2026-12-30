@@ -1,3 +1,8 @@
+![Vegetariano](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/vegetariano.svg)
+
+**Vegetariano · 100% Humano** · decisión: humana · implementación: humana
+Sin herramientas de IA · servido por un humano.
+
 Proyecto: Tarea Octava — Django + DRF
 Instrucciones:
 1. Crear entorno:
