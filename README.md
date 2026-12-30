@@ -1,4 +1,4 @@
-![Vegetariano](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/vegetariano.svg)
+[![Vegetariano](https://raw.githubusercontent.com/DinimixisDEMZ/ai-food-badges/main/badges/vegetariano.svg)](https://github.com/DinimixisDEMZ/ai-food-badges)
 
 **Vegetariano · 100% Humano** · decisión: humana · implementación: humana
 Sin herramientas de IA · servido por un humano.
